@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Modern Gypsum Ceiling Projects - Planner</title>
+<link rel="stylesheet" href="style.css" />
+<script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+</head>
+<body>
+<header><h1>Modern Gypsum Ceiling Projects</h1></header>
+
+<main>
+  <section class="project-management">
+    <label for="project-select">Select Project:</label>
+    <select id="project-select" aria-label="Select Project"></select>
+    <button id="btn-new-project">New Project</button>
+    <button id="btn-delete-project">Delete Project</button>
+  </section>
+
+  <section id="areas-container">
+    <!-- Dynamic area blocks inserted here -->
+  </section>
+
+  <section class="view-controls">
+    <button id="btn-gantt-view" class="active">Gantt View</button>
+    <button id="btn-legend-view">Legend View</button>
+  </section>
+
+  <button id="btn-download-page" class="download-btn">Download Page</button>
+
+  <section id="legend-view" class="hidden">
+    <h2>Team Legend & Color Picker</h2>
+    <div id="legend-list"></div>
+    <button id="btn-add-team">Add Team</button>
+  </section>
+</main>
+
+<script src="utils.js" type="module"></script>
+<script src="script.js" type="module"></script>
+</body>
+</html>
